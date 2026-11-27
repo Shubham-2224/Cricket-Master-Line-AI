@@ -107,6 +107,14 @@ export const Footer: React.FC<FooterProps> = ({
                   Support
                 </button>
               </li>
+              <li>
+                <button
+                  onClick={(e) => handleLinkClick(e, 'ads')}
+                  className="hover:text-white transition-colors focus:outline-none focus-visible:ring-1 focus-visible:ring-[#E879F9]"
+                >
+                  Ads
+                </button>
+              </li>
             </ul>
           </div>
 
@@ -141,6 +149,15 @@ export const Footer: React.FC<FooterProps> = ({
                 >
                   <FileText className="w-3.5 h-3.5 text-[#C4B5FD]" />
                   <span>Terms and Conditions</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  onClick={(e) => handleLinkClick(e, 'ads')}
+                  className="hover:text-white transition-colors flex items-center gap-1.5 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#E879F9]"
+                >
+                  <FileText className="w-3.5 h-3.5 text-[#E879F9]" />
+                  <span>app-ads.txt</span>
                 </button>
               </li>
               <li>

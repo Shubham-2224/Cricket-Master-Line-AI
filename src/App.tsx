@@ -26,9 +26,10 @@ export function App() {
       const path = window.location.pathname.replace(/\/$/, '');
       const hash = window.location.hash;
 
-      if (path === '/app-ads.txt') {
+      if (path === '/app-ads.txt' || path === '/ads' || hash === '#ads') {
         setActiveRoute('app-ads');
         document.title = 'app-ads.txt';
+        window.scrollTo({ top: 0, behavior: 'instant' });
       } else if (path === '/support' || hash === '#support') {
         setActiveRoute('support');
         document.title = 'Support & Help Desk | Cricket Master Line AI';
@@ -57,7 +58,12 @@ export function App() {
   }, []);
 
   const navigateTo = (route: string) => {
-    if (route === 'support') {
+    if (route === 'ads' || route === 'app-ads') {
+      setActiveRoute('app-ads');
+      window.history.pushState({}, '', '/app-ads.txt');
+      document.title = 'app-ads.txt';
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    } else if (route === 'support') {
       setActiveRoute('support');
       window.history.pushState({}, '', '/support');
       document.title = 'Support & Help Desk | Cricket Master Line AI';
@@ -102,9 +108,11 @@ export function App() {
 
   if (activeRoute === 'app-ads') {
     return (
-      <pre className="font-mono text-black bg-white min-h-screen p-4 m-0 text-sm whitespace-pre-wrap select-text">
-        google.com, pub-1066929415605370, DIRECT, f08c47fec0942fa0
-      </pre>
+      <div className="min-h-screen bg-[#0f0f0f] text-white p-4 font-mono text-sm selection:bg-white selection:text-black">
+        <pre className="m-0 whitespace-pre-wrap font-mono">
+          google.com, pub-1066929415605370, DIRECT, f08c47fec0942fa0
+        </pre>
+      </div>
     );
   }
 

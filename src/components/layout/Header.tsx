@@ -31,10 +31,16 @@ export const Header = ({
     { label: 'About', href: '#about', route: 'home' },
     { label: 'FAQ', href: '#faq', route: 'home' },
     { label: 'Support', href: '/support', route: 'support' },
+    { label: 'Ads', href: '/app-ads.txt', route: 'ads' },
   ];
 
   const handleNavClick = (href: string, targetRoute: string) => {
     setIsMobileMenuOpen(false);
+
+    if (targetRoute === 'ads') {
+      onNavigate('ads');
+      return;
+    }
 
     if (targetRoute === 'support') {
       onNavigate('support');
@@ -80,7 +86,9 @@ export const Header = ({
           {/* Desktop Navigation Links */}
           <nav className="hidden md:flex items-center gap-6" aria-label="Main Navigation">
             {navItems.map((item) => {
-              const isItemActive = item.route === 'support' && activeRoute === 'support';
+              const isItemActive =
+                (item.route === 'support' && activeRoute === 'support') ||
+                (item.route === 'ads' && activeRoute === 'app-ads');
               return (
                 <button
                   key={item.label}
@@ -136,7 +144,9 @@ export const Header = ({
         <div className="md:hidden fixed inset-x-0 top-[60px] bg-[#10091F]/98 backdrop-blur-xl border-b border-white/10 shadow-2xl transition-all p-6 space-y-4 animate-in slide-in-from-top-4">
           <nav className="flex flex-col space-y-2">
             {navItems.map((item) => {
-              const isItemActive = item.route === 'support' && activeRoute === 'support';
+              const isItemActive =
+                (item.route === 'support' && activeRoute === 'support') ||
+                (item.route === 'ads' && activeRoute === 'app-ads');
               return (
                 <button
                   key={item.label}
