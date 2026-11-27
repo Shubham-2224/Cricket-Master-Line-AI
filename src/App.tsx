@@ -17,7 +17,7 @@ import { TermsConditions } from './pages/TermsConditions';
 import { Support } from './pages/Support';
 
 export function App() {
-  const [activeRoute, setActiveRoute] = useState<'home' | 'privacy' | 'terms' | 'support'>('home');
+  const [activeRoute, setActiveRoute] = useState<'home' | 'privacy' | 'terms' | 'support' | 'app-ads'>('home');
   const [isDownloadModalOpen, setIsDownloadModalOpen] = useState(false);
 
   // Sync route with window pathname or hash
@@ -26,7 +26,10 @@ export function App() {
       const path = window.location.pathname.replace(/\/$/, '');
       const hash = window.location.hash;
 
-      if (path === '/support' || hash === '#support') {
+      if (path === '/app-ads.txt') {
+        setActiveRoute('app-ads');
+        document.title = 'app-ads.txt';
+      } else if (path === '/support' || hash === '#support') {
         setActiveRoute('support');
         document.title = 'Support & Help Desk | Cricket Master Line AI';
         window.scrollTo({ top: 0, behavior: 'instant' });
@@ -96,6 +99,14 @@ export function App() {
       if (el) el.scrollIntoView({ behavior: 'smooth' });
     }
   };
+
+  if (activeRoute === 'app-ads') {
+    return (
+      <pre className="font-mono text-black bg-white min-h-screen p-4 m-0 text-sm whitespace-pre-wrap select-text">
+        google.com, pub-1066929415605370, DIRECT, f08c47fec0942fa0
+      </pre>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-[#10091F] text-white flex flex-col font-sans selection:bg-[#841770] selection:text-white">
