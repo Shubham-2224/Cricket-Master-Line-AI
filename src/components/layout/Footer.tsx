@@ -180,7 +180,7 @@ export const Footer: React.FC<FooterProps> = ({
             &copy; {CURRENT_YEAR} {siteConfig.appName}. All rights reserved.
           </div>
           <div className="text-center md:text-right">
-            <span>This website introduces the mobile application. It does not provide live scorecards or betting services.</span>
+            <span>Live cricket scores and AI analysis are available in the Cricket Master Line AI app. We do not offer betting or gambling services.</span>
           </div>
         </div>
 

@@ -73,9 +73,8 @@ export const TermsConditions: React.FC<TermsConditionsProps> = ({ onBack }) => {
           <section className="space-y-3">
             <h2 className="text-xl font-bold font-heading text-white">3. Nature of this Introductory Website</h2>
             <p>
-              This website serves exclusively to introduce {siteConfig.appName}. It does not host live match scores,
-              live scorecards, or real-time ball-by-ball commentary. Match information experiences are provided within
-              the mobile application where supported.
+              This website introduces {siteConfig.appName}. Live match scores, scorecards, and real-time
+              ball-by-ball commentary are provided within the mobile application.
             </p>
           </section>
 

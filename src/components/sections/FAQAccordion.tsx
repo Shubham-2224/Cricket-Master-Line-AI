@@ -12,9 +12,9 @@ export const FAQAccordion: React.FC = () => {
         'Cricket Master Line AI is a cricket-focused mobile application combining cricket score information with AI-powered analysis.',
     },
     {
-      question: 'Does Cricket Master Line AI provide cricket scores?',
+      question: 'Does Cricket Master Line AI provide live cricket scores?',
       answer:
-        "Yes. The cricket score experience lives inside the mobile application, alongside its AI-powered analysis.",
+        "Yes. Cricket Master Line AI provides live cricket scores inside the mobile application, alongside its AI-powered analysis.",
     },
     {
       question: 'What is AI cricket analysis?',
@@ -27,9 +27,9 @@ export const FAQAccordion: React.FC = () => {
         'Cricket Master Line AI is available for Android on Google Play. Use any download button on this website to open the official listing.',
     },
     {
-      question: 'Is this website a live cricket score platform?',
+      question: 'Where can I follow live cricket scores?',
       answer:
-        'No. This website introduces Cricket Master Line AI and its features. It does not display live cricket scores or scorecards.',
+        'Live scores, ball-by-ball updates and full scorecards are provided inside the Cricket Master Line AI app. This website introduces the app and its features; download it from Google Play to follow matches live.',
     },
     {
       question: 'How can I contact the team?',
