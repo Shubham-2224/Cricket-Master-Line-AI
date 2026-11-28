@@ -1,6 +1,7 @@
 import React from 'react';
 import { Logo } from '../common/Logo';
 import { GooglePlayButton } from '../common/GooglePlayButton';
+import { SocialLinks } from '../common/SocialLinks';
 import { siteConfig } from '../../config/siteConfig';
 import { Download, Mail, Shield, FileText, HelpCircle } from 'lucide-react';
 
@@ -51,6 +52,12 @@ export const Footer: React.FC<FooterProps> = ({
             </p>
             <div className="pt-3">
               <GooglePlayButton size="md" />
+            </div>
+            <div className="pt-4 space-y-3">
+              <h4 className="text-xs font-bold font-heading uppercase tracking-wider text-white">
+                Follow us
+              </h4>
+              <SocialLinks />
             </div>
           </div>
 

@@ -37,6 +37,11 @@ export interface SiteConfig {
     email: string;
     supportNote: string;
   };
+  social: {
+    id: 'instagram' | 'facebook' | 'whatsapp' | 'youtube' | 'x';
+    label: string;
+    url: string;
+  }[];
   legal: {
     entityName: string;
     lastUpdated: string;
@@ -75,6 +80,14 @@ export const siteConfig: SiteConfig = {
     email: "contact@cricketmasterline.ai", // Draft contact placeholder
     supportNote: "For general inquiries and product questions regarding Cricket Master Line AI.",
   },
+  // Official social media accounts. WhatsApp uses the number with India's country code (91).
+  social: [
+    { id: 'instagram', label: 'Instagram', url: 'https://www.instagram.com/cricketmasterlineai/' },
+    { id: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/profile.php?id=61595706391858' },
+    { id: 'whatsapp', label: 'WhatsApp', url: 'https://wa.me/918624851123' },
+    { id: 'youtube', label: 'YouTube', url: 'https://www.youtube.com/@CricketLineMasterAI' },
+    { id: 'x', label: 'X (Twitter)', url: 'https://x.com/CorelineCMLAI' },
+  ],
   legal: {
     entityName: "Cricket Master Line AI Development Team",
     lastUpdated: "October 2026",
