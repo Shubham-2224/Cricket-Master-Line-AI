@@ -9,20 +9,20 @@ export const HowItWorks = ({ onOpenDownload }: HowItWorksProps) => {
     {
       step: '01',
       title: 'Download the App',
-      description: 'Get Cricket Master Line AI on your compatible mobile device.',
+      description: 'Install Cricket Master Line AI from Google Play on your Android device.',
       icon: Download,
       action: onOpenDownload,
-      actionLabel: 'Check Availability',
+      actionLabel: 'Get it on Google Play',
     },
     {
       step: '02',
-      title: 'Explore Cricket Information',
+      title: 'Follow the cricket',
       description: 'Discover the cricket information and features available inside the application.',
       icon: Compass,
     },
     {
       step: '03',
-      title: 'Explore AI Analysis',
+      title: 'Go deeper with AI',
       description: 'Use the app\'s available AI-powered analysis tools to explore the game from a more analytical perspective.',
       icon: Cpu,
     },
@@ -34,12 +34,12 @@ export const HowItWorks = ({ onOpenDownload }: HowItWorksProps) => {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-wider text-[#C4B5FD]">
-            <span>Seamless Onboarding</span>
+          <div className="eyebrow">
+            <span>How it works</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Your Cricket Experience, Simplified
+          <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] lg:leading-[1.08] font-bold font-heading text-white text-balance">
+            Up and running in three steps
           </h2>
 
           <p className="text-base sm:text-lg text-[#BDB4C9] leading-relaxed">
@@ -55,7 +55,7 @@ export const HowItWorks = ({ onOpenDownload }: HowItWorksProps) => {
             return (
               <div
                 key={item.step}
-                className="relative rounded-3xl bg-[#1B1230] border border-white/10 p-8 flex flex-col justify-between hover:border-[#841770]/50 transition-all duration-300 shadow-xl"
+                className="relative rounded-3xl card-premium p-8 flex flex-col justify-between hover:border-[#841770]/50 transition-all duration-300 shadow-xl"
               >
                 {/* Step indicator watermark */}
                 <div className="text-5xl font-extrabold font-heading text-white/5 absolute top-6 right-6 select-none">
@@ -65,11 +65,11 @@ export const HowItWorks = ({ onOpenDownload }: HowItWorksProps) => {
                 <div>
                   {/* Step Header */}
                   {item.step === '01' ? (
-                    <div className="h-14 w-14 rounded-2xl overflow-hidden bg-white border border-white/20 shadow-lg mb-6 flex items-center justify-center p-1">
+                    <div className="h-14 w-14 rounded-2xl overflow-hidden ring-1 ring-white/20 shadow-lg mb-6">
                       <img
                         src="/assets/app_icon.png"
                         alt="Cricket Master Line AI App Icon"
-                        className="w-full h-full object-contain"
+                        className="w-full h-full object-cover"
                       />
                     </div>
                   ) : (

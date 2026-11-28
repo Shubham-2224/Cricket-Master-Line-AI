@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronDown, HelpCircle } from 'lucide-react';
+import { ChevronDown } from 'lucide-react';
 import { siteConfig } from '../../config/siteConfig';
 
 export const FAQAccordion: React.FC = () => {
@@ -14,17 +14,17 @@ export const FAQAccordion: React.FC = () => {
     {
       question: 'Does Cricket Master Line AI provide cricket scores?',
       answer:
-        "The application is designed to provide a cricket score experience. Visit the app's official download page to explore its available features.",
+        "Yes. The cricket score experience lives inside the mobile application, alongside its AI-powered analysis.",
     },
     {
       question: 'What is AI cricket analysis?',
       answer:
-        'It refers to using artificial intelligence to help interpret cricket-related information and surface insights, depending on the capabilities supported by the application.',
+        'It means using artificial intelligence to interpret cricket information and surface insights that are easy to miss in a plain scorecard.',
     },
     {
       question: 'Where can I download the application?',
       answer:
-        'Use the official app download link provided on this website.',
+        'Cricket Master Line AI is available for Android on Google Play. Use any download button on this website to open the official listing.',
     },
     {
       question: 'Is this website a live cricket score platform?',
@@ -47,17 +47,16 @@ export const FAQAccordion: React.FC = () => {
         
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-wider text-[#E879F9]">
-            <HelpCircle className="w-3.5 h-3.5" />
-            <span>Got Questions?</span>
+          <div className="eyebrow">
+            <span>FAQ</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Frequently Asked Questions
+          <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] lg:leading-[1.08] font-bold font-heading text-white text-balance">
+            Frequently asked questions
           </h2>
 
           <p className="text-base text-[#BDB4C9] leading-relaxed">
-            Find answers to common questions about Cricket Master Line AI and this introductory website.
+            Find answers to common questions about Cricket Master Line AI.
           </p>
         </div>
 
@@ -71,7 +70,7 @@ export const FAQAccordion: React.FC = () => {
             return (
               <div
                 key={faq.question}
-                className="rounded-2xl bg-[#1B1230] border border-white/10 overflow-hidden transition-all duration-200"
+                className="rounded-2xl card-premium overflow-hidden transition-all duration-200"
               >
                 <button
                   id={buttonId}

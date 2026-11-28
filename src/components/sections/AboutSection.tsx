@@ -11,7 +11,7 @@ export const AboutSection: React.FC = () => {
     {
       icon: Lightbulb,
       title: 'Intelligent Pattern Discovery',
-      desc: 'Exploring performance trends and tactical shifts through conceptual AI-assisted modeling.',
+      desc: 'Exploring performance trends and tactical shifts through AI-assisted analysis.',
     },
     {
       icon: Smartphone,
@@ -30,11 +30,11 @@ export const AboutSection: React.FC = () => {
           
           {/* Left Column: Text & Benefits */}
           <div className="lg:col-span-6 space-y-6">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-wider text-[#C4B5FD]">
-              <span>About The Platform</span>
+            <div className="eyebrow">
+              <span>About the app</span>
             </div>
 
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white tracking-tight">
+            <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] lg:leading-[1.08] font-bold font-heading text-white text-balance">
               Meet Cricket Master Line AI
             </h2>
 
@@ -71,7 +71,7 @@ export const AboutSection: React.FC = () => {
 
             <div className="flex items-center gap-2 text-xs text-[#8E83A2] pt-2">
               <ShieldCheck className="w-4 h-4 text-[#E879F9]" />
-              <span>Independent cricket technology companion concept</span>
+              <span>An independent cricket technology companion</span>
             </div>
           </div>
 
@@ -89,14 +89,14 @@ export const AboutSection: React.FC = () => {
                 <div className="flex items-center justify-between">
                   <div>
                     <div className="text-xs font-bold uppercase tracking-wider text-[#E879F9]">
-                      AI Telemetry Concept
+                      AI Match Analysis
                     </div>
                     <div className="text-sm font-semibold text-white">
                       Analytical Match Understanding
                     </div>
                   </div>
                   <span className="text-[10px] text-[#8E83A2] px-2 py-1 rounded bg-black/50 border border-white/10">
-                    Concept Art
+                    Illustration
                   </span>
                 </div>
               </div>

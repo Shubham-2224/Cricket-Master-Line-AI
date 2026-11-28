@@ -14,42 +14,42 @@ export const FeaturesGrid: React.FC = () => {
       icon: Trophy,
       title: 'Cricket Score Experience',
       description:
-        'A mobile-focused way to stay connected with cricket score information. The actual score experience is available in the application, not on this website.',
+        'Stay connected to the game with a fast, mobile-first cricket score experience, available inside the app.',
       badge: 'Mobile App',
     },
     {
       icon: Brain,
       title: 'AI Cricket Analysis',
       description:
-        'Discover AI-powered cricket analysis and game-related insights through the application.',
+        'AI-powered analysis that surfaces the insights hiding behind the numbers.',
       badge: 'AI Core',
     },
     {
       icon: Compass,
       title: 'Match Insights',
       description:
-        'Explore contextual information designed to help fans understand cricket matches more deeply, where supported by the app.',
+        'Contextual information designed to help you understand every match more deeply.',
       badge: 'Context',
     },
     {
       icon: LineChart,
       title: 'Performance Understanding',
       description:
-        'A more analytical perspective on cricket performance and match information.',
+        'A sharper, more analytical perspective on performance and match information.',
       badge: 'Analytics',
     },
     {
       icon: Smartphone,
       title: 'Modern Mobile Experience',
       description:
-        'A dedicated app experience built for people who follow and enjoy cricket.',
+        'A polished, dedicated app built for people who live and breathe cricket.',
       badge: 'Native Feel',
     },
     {
       icon: Cpu,
       title: 'Cricket Intelligence',
       description:
-        'Bringing cricket information and AI-assisted analysis into one product experience.',
+        'Cricket information and AI-assisted analysis, united in one seamless product.',
       badge: 'Intelligence',
     },
   ];
@@ -63,12 +63,12 @@ export const FeaturesGrid: React.FC = () => {
         
         {/* Section Heading */}
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-wider text-[#E879F9]">
-            <span>Capabilities &amp; Features</span>
+          <div className="eyebrow">
+            <span>Features</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white tracking-tight">
-            Designed for Meaningful Cricket Insight
+          <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] lg:leading-[1.08] font-bold font-heading text-white text-balance">
+            Designed for meaningful cricket insight
           </h2>
 
           <p className="text-base sm:text-lg text-[#BDB4C9] leading-relaxed">
@@ -84,7 +84,7 @@ export const FeaturesGrid: React.FC = () => {
             return (
               <div
                 key={feature.title}
-                className="group relative p-8 rounded-3xl bg-[#1B1230] border border-white/10 hover:border-[#841770]/60 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_rgba(132,23,112,0.2)] flex flex-col justify-between"
+                className="group relative p-8 rounded-3xl card-premium hover:border-[#841770]/60 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_12px_32px_rgba(132,23,112,0.2)] flex flex-col justify-between"
               >
                 <div>
                   {/* Top Icon and Badge */}
@@ -110,7 +110,7 @@ export const FeaturesGrid: React.FC = () => {
 
                 {/* Subtle Card Footer Indicator */}
                 <div className="mt-6 pt-4 border-t border-white/5 flex items-center justify-between text-xs text-[#8E83A2]">
-                  <span>Application Feature</span>
+                  <span>In the app</span>
                   <div className="h-1.5 w-1.5 rounded-full bg-[#E879F9]/50 group-hover:bg-[#E879F9] transition-colors" />
                 </div>
               </div>

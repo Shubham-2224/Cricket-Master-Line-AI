@@ -57,6 +57,52 @@ export function App() {
     };
   }, []);
 
+  // Reveal cards and section headings as they scroll into view
+  useEffect(() => {
+    if (activeRoute === 'app-ads') return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const targets = Array.from(
+      document.querySelectorAll<HTMLElement>('main .card-premium, main section h2')
+    ).filter((el) => el.getBoundingClientRect().top > window.innerHeight * 0.9);
+
+    const timers: number[] = [];
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target as HTMLElement;
+          observer.unobserve(el);
+          el.classList.add('reveal-in');
+          // Drop the helper classes afterwards so hover transitions behave normally
+          timers.push(
+            window.setTimeout(() => {
+              el.classList.remove('reveal', 'reveal-in');
+              el.style.removeProperty('--reveal-delay');
+            }, 1300)
+          );
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -6% 0px' }
+    );
+
+    targets.forEach((el) => {
+      const siblings = el.parentElement ? Array.from(el.parentElement.children) : [];
+      el.style.setProperty('--reveal-delay', `${(siblings.indexOf(el) % 4) * 80}ms`);
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+
+    return () => {
+      observer.disconnect();
+      timers.forEach((t) => window.clearTimeout(t));
+      targets.forEach((el) => {
+        el.classList.remove('reveal', 'reveal-in');
+        el.style.removeProperty('--reveal-delay');
+      });
+    };
+  }, [activeRoute]);
+
   const navigateTo = (route: string) => {
     if (route === 'ads' || route === 'app-ads') {
       setActiveRoute('app-ads');

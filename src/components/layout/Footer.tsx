@@ -1,5 +1,6 @@
 import React from 'react';
 import { Logo } from '../common/Logo';
+import { GooglePlayButton } from '../common/GooglePlayButton';
 import { siteConfig } from '../../config/siteConfig';
 import { Download, Mail, Shield, FileText, HelpCircle } from 'lucide-react';
 
@@ -48,8 +49,8 @@ export const Footer: React.FC<FooterProps> = ({
               Cricket Master Line AI is a cricket score mobile application crafted to bring match
               information and AI-powered cricket analysis together in one intelligent mobile experience.
             </p>
-            <div className="pt-2 text-xs text-[#8E83A2]">
-              Designed for cricket enthusiasts seeking deeper match context.
+            <div className="pt-3">
+              <GooglePlayButton size="md" />
             </div>
           </div>
 
@@ -158,7 +159,7 @@ export const Footer: React.FC<FooterProps> = ({
                   className="inline-flex items-center gap-2 text-xs font-semibold px-4 py-2 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 text-white transition-colors"
                 >
                   <Download className="w-3.5 h-3.5 text-[#E879F9]" />
-                  <span>Download App Status</span>
+                  <span>Download the app</span>
                 </button>
               </li>
             </ul>
@@ -172,7 +173,7 @@ export const Footer: React.FC<FooterProps> = ({
             &copy; {CURRENT_YEAR} {siteConfig.appName}. All rights reserved.
           </div>
           <div className="text-center md:text-right">
-            <span>Introductory website for mobile application. Does not provide live scorecards or betting services.</span>
+            <span>This website introduces the mobile application. It does not provide live scorecards or betting services.</span>
           </div>
         </div>
 

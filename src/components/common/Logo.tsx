@@ -24,11 +24,11 @@ export const Logo = ({
   return (
     <div className={`inline-flex items-center gap-3 select-none ${className}`}>
       {/* Official Cricket Master Line AI App Icon */}
-      <div className={`relative shrink-0 overflow-hidden shadow-[0_4px_16px_rgba(132,23,112,0.35)] border border-white/15 bg-white ${iconDimensions}`}>
+      <div className={`relative shrink-0 overflow-hidden shadow-[0_4px_16px_rgba(132,23,112,0.35)] ring-1 ring-white/20 ${iconDimensions}`}>
         <img
           src="/assets/app_icon.png"
           alt="Cricket Master Line AI Official App Icon"
-          className="w-full h-full object-contain block"
+          className="w-full h-full object-cover block"
           loading="eager"
         />
       </div>

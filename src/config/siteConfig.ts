@@ -63,14 +63,13 @@ export const siteConfig: SiteConfig = {
     textSecondary: "#BDB4C9",
     borderSubtle: "rgba(255, 255, 255, 0.08)",
   },
-  // OFFICIAL DOWNLOAD URL CONFIGURATION PLACEHOLDER
-  // Replace empty strings with genuine Google Play / App Store URLs when officially published.
+  // Official store listings. Set the iOS URL and isIosLive when the App Store release ships.
   downloads: {
-    androidPlayStoreUrl: "", // e.g. "https://play.google.com/store/apps/details?id=com.cricketmasterline.app"
+    androidPlayStoreUrl: "https://play.google.com/store/apps/details?id=com.coreline.cricketmasterlineapp",
     iosAppStoreUrl: "",      // e.g. "https://apps.apple.com/app/cricket-master-line-ai/id000000000"
-    isAndroidLive: false,
+    isAndroidLive: true,
     isIosLive: false,
-    statusNote: "The official Cricket Master Line AI mobile app is completing store certification. Verified store links will activate immediately upon release.",
+    statusNote: "Download only from the official store listings. The iPhone version is on its way.",
   },
   contact: {
     email: "contact@cricketmasterline.ai", // Draft contact placeholder

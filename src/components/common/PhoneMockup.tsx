@@ -48,7 +48,7 @@ export const PhoneMockup = ({
             </div>
 
             {/* The Actual Application Screen Image */}
-            <div className="relative w-full overflow-hidden bg-white aspect-[716/1600]">
+            <div className="relative w-full overflow-hidden bg-white aspect-[716/1451]">
               <img
                 src="/assets/mobile_screen_actual.jpg"
                 alt="Cricket Master Line AI Official Mobile Application Interface"
@@ -60,10 +60,6 @@ export const PhoneMockup = ({
               <div className="absolute inset-0 pointer-events-none bg-gradient-to-tr from-transparent via-white/[0.05] to-transparent opacity-90" />
             </div>
 
-            {/* Bottom Bezel with Home Indicator Bar */}
-            <div className="relative h-4 w-full bg-[#140C24] flex items-center justify-center z-20 shrink-0 border-t border-white/5">
-              <div className="h-1 w-24 rounded-full bg-white/40" />
-            </div>
 
           </div>
 

@@ -1,4 +1,4 @@
-import { Network, Activity, Layers, Sparkles, Info } from 'lucide-react';
+import { Network, Activity, Layers, Info } from 'lucide-react';
 
 export const AIAnalysisSection = () => {
   return (
@@ -10,13 +10,12 @@ export const AIAnalysisSection = () => {
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-gradient-to-r from-[#3C1392]/40 to-[#841770]/40 border border-[#E879F9]/30 text-xs font-semibold uppercase tracking-wider text-[#E879F9] shadow-inner">
-            <Sparkles className="w-3.5 h-3.5 text-[#E879F9]" />
-            <span>AI Innovation Showcase</span>
+          <div className="eyebrow">
+            <span>AI Analysis</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-white tracking-tight">
-            See Cricket Through an AI Lens
+          <h2 className="text-3xl sm:text-4xl lg:text-[3.25rem] lg:leading-[1.08] font-bold font-heading text-white text-balance">
+            See cricket through an AI lens
           </h2>
 
           <p className="text-base sm:text-lg text-[#BDB4C9] leading-relaxed">
@@ -29,7 +28,7 @@ export const AIAnalysisSection = () => {
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           
           {/* Concept 1: Match Context */}
-          <div className="relative rounded-3xl bg-[#1B1230] border border-white/10 p-8 flex flex-col justify-between hover:border-[#841770]/60 transition-all duration-300 shadow-xl group">
+          <div className="relative rounded-3xl card-premium p-8 flex flex-col justify-between hover:border-[#841770]/60 transition-all duration-300 shadow-xl group">
             <div>
               {/* Concept Header */}
               <div className="flex items-center justify-between mb-6">
@@ -37,7 +36,7 @@ export const AIAnalysisSection = () => {
                   <Layers className="w-6 h-6" />
                 </div>
                 <span className="text-xs font-mono text-[#E879F9] px-2.5 py-1 rounded-full bg-white/5 border border-white/5">
-                  Concept 01
+                  01
                 </span>
               </div>
 
@@ -46,9 +45,9 @@ export const AIAnalysisSection = () => {
               </h3>
 
               <p className="text-sm text-[#BDB4C9] leading-relaxed mb-6">
-                Explain how match information can provide useful context for cricket fans. By observing
-                phases of play together rather than in isolation, cricket enthusiasts can follow how conditions
-                influence match flow.
+                Every match has a shape. By reading the phases of play together rather than in
+                isolation, the app helps you follow how conditions and momentum influence the flow
+                of the game.
               </p>
             </div>
 
@@ -76,7 +75,7 @@ export const AIAnalysisSection = () => {
           </div>
 
           {/* Concept 2: Performance Patterns */}
-          <div className="relative rounded-3xl bg-[#1B1230] border border-white/10 p-8 flex flex-col justify-between hover:border-[#841770]/60 transition-all duration-300 shadow-xl group">
+          <div className="relative rounded-3xl card-premium p-8 flex flex-col justify-between hover:border-[#841770]/60 transition-all duration-300 shadow-xl group">
             <div>
               {/* Concept Header */}
               <div className="flex items-center justify-between mb-6">
@@ -84,7 +83,7 @@ export const AIAnalysisSection = () => {
                   <Activity className="w-6 h-6" />
                 </div>
                 <span className="text-xs font-mono text-[#E879F9] px-2.5 py-1 rounded-full bg-white/5 border border-white/5">
-                  Concept 02
+                  02
                 </span>
               </div>
 
@@ -93,8 +92,8 @@ export const AIAnalysisSection = () => {
               </h3>
 
               <p className="text-sm text-[#BDB4C9] leading-relaxed mb-6">
-                Introduce the concept of analyzing cricket performance and trends where the application
-                supports it. Recognizing shifts in momentum and strategic adaptations provides richer insight into team rhythm.
+                Look past the scorecard to the trends underneath. Shifts in momentum and tactical
+                adjustments reveal the rhythm of a team across an innings.
               </p>
             </div>
 
@@ -145,7 +144,7 @@ export const AIAnalysisSection = () => {
           </div>
 
           {/* Concept 3: AI-Assisted Insights */}
-          <div className="relative rounded-3xl bg-[#1B1230] border border-white/10 p-8 flex flex-col justify-between hover:border-[#841770]/60 transition-all duration-300 shadow-xl group">
+          <div className="relative rounded-3xl card-premium p-8 flex flex-col justify-between hover:border-[#841770]/60 transition-all duration-300 shadow-xl group">
             <div>
               {/* Concept Header */}
               <div className="flex items-center justify-between mb-6">
@@ -153,7 +152,7 @@ export const AIAnalysisSection = () => {
                   <Network className="w-6 h-6" />
                 </div>
                 <span className="text-xs font-mono text-[#E879F9] px-2.5 py-1 rounded-full bg-white/5 border border-white/5">
-                  Concept 03
+                  03
                 </span>
               </div>
 
@@ -162,8 +161,8 @@ export const AIAnalysisSection = () => {
               </h3>
 
               <p className="text-sm text-[#BDB4C9] leading-relaxed mb-6">
-                Explain the role of AI in organizing and interpreting cricket-related information.
-                Modern algorithms help distill complex game dynamics into understandable narratives and clear trends.
+                AI organises and interprets cricket information for you, distilling complex match
+                dynamics into clear narratives and trends you can read at a glance.
               </p>
             </div>
 
@@ -197,8 +196,7 @@ export const AIAnalysisSection = () => {
         <div className="mt-12 p-4 rounded-2xl bg-white/5 border border-white/5 flex items-center gap-3 text-xs text-[#8E83A2] max-w-2xl mx-auto text-center">
           <Info className="w-4 h-4 text-[#C4B5FD] shrink-0" />
           <span>
-            <strong>Illustrative Marketing Visuals:</strong> The diagrams and models presented above are conceptual
-            illustrations highlighting analytical capabilities and do not represent live match scores or speculative predictions.
+            The diagrams above are illustrative and do not represent live match scores or predictions.
           </span>
         </div>
 

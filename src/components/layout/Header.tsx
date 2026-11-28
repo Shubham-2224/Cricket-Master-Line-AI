@@ -62,7 +62,7 @@ export const Header = ({
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         isScrolled
-          ? 'bg-[#10091F]/90 backdrop-blur-md border-b border-white/10 shadow-lg py-3'
+          ? 'bg-[#10091F]/75 backdrop-blur-xl border-b border-white/10 shadow-[0_10px_40px_-20px_rgba(0,0,0,0.9)] py-3'
           : 'bg-transparent py-5'
       }`}
     >
@@ -78,17 +78,20 @@ export const Header = ({
           </button>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden md:flex items-center gap-6" aria-label="Main Navigation">
+          <nav
+            className="hidden md:flex items-center gap-1 px-2 py-1.5 rounded-full bg-white/[0.04] border border-white/10 backdrop-blur-md"
+            aria-label="Main Navigation"
+          >
             {navItems.map((item) => {
               const isItemActive = item.route === 'support' && activeRoute === 'support';
               return (
                 <button
                   key={item.label}
                   onClick={() => handleNavClick(item.href, item.route)}
-                  className={`text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E879F9] rounded px-2.5 py-1 ${
+                  className={`text-sm font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E879F9] rounded-full px-3.5 py-1.5 ${
                     isItemActive
-                      ? 'text-[#E879F9] bg-white/10 font-semibold'
-                      : 'text-[#BDB4C9] hover:text-white'
+                      ? 'text-white bg-white/10 font-semibold'
+                      : 'text-[#BDB4C9] hover:text-white hover:bg-white/5'
                   }`}
                 >
                   {item.label}
@@ -101,7 +104,7 @@ export const Header = ({
           <div className="hidden md:flex items-center gap-4">
             <button
               onClick={onOpenDownload}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white bg-gradient-to-r from-[#3C1392] to-[#841770] hover:brightness-110 active:scale-95 transition-all shadow-[0_4px_16px_rgba(132,23,112,0.35)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E879F9]"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-white btn-primary hover:brightness-110 active:scale-95 transition-all shadow-[0_4px_16px_rgba(132,23,112,0.35)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#E879F9]"
             >
               <Download className="w-4 h-4" />
               <span>Download App</span>
