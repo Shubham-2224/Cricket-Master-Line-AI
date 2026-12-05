@@ -24,12 +24,12 @@ export const FAQAccordion: React.FC = () => {
     {
       question: 'Where can I download the application?',
       answer:
-        'Cricket Master Line AI is available for Android on Google Play. Use any download button on this website to open the official listing.',
+        'Cricket Master Line AI is available for Android on Google Play and for iPhone on the Apple App Store. Use any download button on this website to open the official listings.',
     },
     {
       question: 'Where can I follow live cricket scores?',
       answer:
-        'Live scores, ball-by-ball updates and full scorecards are provided inside the Cricket Master Line AI app. This website introduces the app and its features; download it from Google Play to follow matches live.',
+        'Live scores, ball-by-ball updates and full scorecards are provided inside the Cricket Master Line AI app. This website introduces the app and its features; download it from Google Play or the App Store to follow matches live.',
     },
     {
       question: 'How can I contact the team?',

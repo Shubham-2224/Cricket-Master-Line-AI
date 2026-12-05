@@ -89,7 +89,7 @@ export const AppShowcase = ({ onOpenDownload }: AppShowcaseProps) => {
             <Download className="w-5 h-5" />
             <span>Download Cricket Master Line AI</span>
           </button>
-          <p className="mt-4 text-xs text-[#8E83A2]">Available now for Android on Google Play</p>
+          <p className="mt-4 text-xs text-[#8E83A2]">Available now for Android on Google Play and iPhone on the App Store</p>
         </div>
 
       </div>

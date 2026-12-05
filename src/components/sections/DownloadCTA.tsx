@@ -1,10 +1,7 @@
 import { GooglePlayButton } from '../common/GooglePlayButton';
+import { AppStoreButton } from '../common/AppStoreButton';
 
-interface DownloadCTAProps {
-  onOpenDownload: () => void;
-}
-
-export const DownloadCTA = ({ onOpenDownload }: DownloadCTAProps) => {
+export const DownloadCTA = () => {
   return (
     <section className="relative py-24 md:py-32 bg-[#10091F] overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -34,14 +31,9 @@ export const DownloadCTA = ({ onOpenDownload }: DownloadCTAProps) => {
               every match you follow.
             </p>
 
-            <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div className="pt-2 flex flex-wrap items-center justify-center gap-4">
               <GooglePlayButton />
-              <button
-                onClick={onOpenDownload}
-                className="text-sm font-semibold text-white/85 hover:text-white underline underline-offset-4 decoration-white/30 hover:decoration-white transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded"
-              >
-                Other platforms
-              </button>
+              <AppStoreButton />
             </div>
           </div>
 

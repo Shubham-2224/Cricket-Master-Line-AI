@@ -2,6 +2,7 @@ import React from 'react';
 import { Sparkles, ChevronRight, ShieldCheck, Cpu, Smartphone } from 'lucide-react';
 import { PhoneMockup } from '../common/PhoneMockup';
 import { GooglePlayButton } from '../common/GooglePlayButton';
+import { AppStoreButton } from '../common/AppStoreButton';
 
 interface HeroSectionProps {
   onOpenDownload: () => void;
@@ -38,7 +39,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreAI }) => {
           <div className="hero-rise lg:col-span-7 text-center lg:text-left space-y-7">
 
             <div className="eyebrow">
-              <span>Now available on Google Play</span>
+              <span>Now available on Google Play &amp; App Store</span>
             </div>
 
             <h1 className="text-[2.6rem] sm:text-6xl lg:text-[4.5rem] font-bold font-heading text-white leading-[1.04] tracking-[-0.035em] text-balance">
@@ -53,8 +54,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreAI }) => {
             </p>
 
             {/* Call To Action Buttons */}
-            <div className="pt-1 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <div className="pt-1 flex flex-wrap items-center justify-center lg:justify-start gap-3.5">
               <GooglePlayButton />
+              <AppStoreButton />
 
               <button
                 onClick={onExploreAI}
@@ -70,7 +72,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreAI }) => {
             <div className="pt-7 border-t border-white/10 flex flex-wrap items-center justify-center lg:justify-start gap-x-8 gap-y-3 text-sm text-[#BDB4C9]">
               <div className="flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-[#C4B5FD]" />
-                <span>Official Google Play release</span>
+                <span>Official Google Play &amp; App Store release</span>
               </div>
               <div className="flex items-center gap-2">
                 <Cpu className="w-4 h-4 text-[#E879F9]" />
@@ -91,7 +93,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onExploreAI }) => {
                 <span className="absolute inline-flex h-full w-full rounded-full bg-[#4ADE80] opacity-60 animate-ping" />
                 <span className="relative inline-flex h-2 w-2 rounded-full bg-[#4ADE80]" />
               </span>
-              <span className="text-xs font-semibold text-white">Live on Google Play</span>
+              <span className="text-xs font-semibold text-white">Live on Android &amp; iOS</span>
             </div>
 
             <PhoneMockup showBadge={false} />

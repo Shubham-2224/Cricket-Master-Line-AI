@@ -9,10 +9,10 @@ export const HowItWorks = ({ onOpenDownload }: HowItWorksProps) => {
     {
       step: '01',
       title: 'Download the App',
-      description: 'Install Cricket Master Line AI from Google Play on your Android device.',
+      description: 'Install Cricket Master Line AI from Google Play on Android or the App Store on iPhone.',
       icon: Download,
       action: onOpenDownload,
-      actionLabel: 'Get it on Google Play',
+      actionLabel: 'Download the app',
     },
     {
       step: '02',

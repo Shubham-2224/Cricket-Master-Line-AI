@@ -30,7 +30,7 @@ interface SupportFaqItem {
 const SUPPORT_FAQS: SupportFaqItem[] = [
   {
     question: "How do I download and install Cricket Master Line AI?",
-    answer: "You can download the application once official store releases go live on Google Play and Apple App Store. Tap the 'Download App' button in the navigation bar to check the current availability status and sign up for launch alerts."
+    answer: "You can download the application from Google Play (Android) and the Apple App Store (iOS). Tap the 'Download App' button in the navigation bar to open the official store links."
   },
   {
     question: "Why are live AI predictions or match insights momentarily delayed?",

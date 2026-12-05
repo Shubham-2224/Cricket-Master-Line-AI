@@ -221,7 +221,7 @@ export function App() {
             <FAQAccordion />
 
             {/* Section K: Final Download CTA */}
-            <DownloadCTA onOpenDownload={handleOpenDownload} />
+            <DownloadCTA />
           </>
         )}
       </main>

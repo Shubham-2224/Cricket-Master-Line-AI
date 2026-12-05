@@ -68,13 +68,13 @@ export const siteConfig: SiteConfig = {
     textSecondary: "#BDB4C9",
     borderSubtle: "rgba(255, 255, 255, 0.08)",
   },
-  // Official store listings. Set the iOS URL and isIosLive when the App Store release ships.
+  // Official store listings for Android (Google Play) and iOS (Apple App Store).
   downloads: {
     androidPlayStoreUrl: "https://play.google.com/store/apps/details?id=com.coreline.cricketmasterlineapp",
-    iosAppStoreUrl: "",      // e.g. "https://apps.apple.com/app/cricket-master-line-ai/id000000000"
+    iosAppStoreUrl: "https://apps.apple.com/in/app/cricket-master-line-ai/id6827552505",
     isAndroidLive: true,
-    isIosLive: false,
-    statusNote: "Download only from the official store listings. The iPhone version is on its way.",
+    isIosLive: true,
+    statusNote: "Download only from the official Google Play and Apple App Store listings.",
   },
   contact: {
     email: "contact@cricketmasterline.ai", // Draft contact placeholder
